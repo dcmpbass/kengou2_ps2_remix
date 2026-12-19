@@ -2,7 +2,7 @@
 
 Matching-decompilation research for PS2. Maintained by dcmpbass.
 
-Snapshot 2026-12-14: **1,315 / 5,236 function rows marked matched; 73,716 / 1,303,620 recorded bytes (5.65%)**. See [PROGRESS.md](PROGRESS.md).
+Snapshot 2026-12-19: **1,468 / 5,236 function rows marked matched; 86,380 / 1,303,620 recorded bytes (6.63%)**. See [PROGRESS.md](PROGRESS.md).
 
 Counts are stored function rows and sums of size, including libraries, imported records, duplicates and parent/funclet records where present. They are not whole-binary completion. No fresh compile, complete build or gameplay verification was performed.
 
